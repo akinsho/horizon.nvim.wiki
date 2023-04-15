@@ -3,4 +3,7 @@
 ![image](https://user-images.githubusercontent.com/22454918/231746321-fa9aa184-1414-4433-9997-b28242064940.png)
 
 
-<img width="2560" alt="Screenshot 2023-04-13 at 12 35 10" src="https://user-images.githubusercontent.com/22454918/231746696-e56fcfa1-a788-41c7-836e-219589c5a1e6.png">
+<img width="1308" alt="image" src="https://user-images.githubusercontent.com/22454918/232234513-1ff99bb1-7c00-433b-b061-060e9ec1fe78.png">
+
+
+<img width="1201" alt="image" src="https://user-images.githubusercontent.com/22454918/232234444-bd68f424-c6da-4584-aff6-5526954da494.png">
